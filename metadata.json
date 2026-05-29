@@ -1,0 +1,10 @@
+{
+  "name": "Remix: LetterProof OCR \u0026 Proofreader",
+  "description": "Proofread scan images of letters, correct spelling and grammatical errors, and export them to Microsoft Word format.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
